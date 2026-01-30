@@ -1,2 +1,6 @@
 four text file has  be created
+<<<<<<< HEAD
 2132141
+=======
+ 123123
+>>>>>>> feature
